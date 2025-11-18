@@ -1,0 +1,8 @@
+Command: c:\Users\Jonthan_NitroV\esp\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\Jonthan_NitroV\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p COM6 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Jonthan_NitroV\Documents\Cuatrimestre 9\Profe Emanuel\ESP32\contadorNvS\build\contadorNvS.elf C:\Users\Jonthan_NitroV\Documents\Cuatrimestre 9\Profe Emanuel\ESP32\contadorNvS\build\bootloader\bootloader.elf --force-color -m 'c:\Users\Jonthan_NitroV\esp\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\Jonthan_NitroV\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'COM6'
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM6 instead...[0m
+[0;33m--- esp-idf-monitor 1.8.0 on \\.\COM6 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- Connection to \\.\COM6 failed. Available ports:
+[0m
+[0m
